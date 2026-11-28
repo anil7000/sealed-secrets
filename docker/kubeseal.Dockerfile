@@ -1,4 +1,4 @@
-FROM gcr.io/distroless/static@sha256:f2ea2709ac8db56323cbd7d014277f32cb572d9ea124b0076f7aafe5980678fe
+FROM gcr.io/distroless/static@sha256:4c2cd1dee442c9a99924a378c7c126fac8fef14771579ef567c3f2bdd7a5122a
 LABEL maintainer "Sealed Secrets <sealed-secrets.pdl@broadcom.com>"
 
 USER 1001
